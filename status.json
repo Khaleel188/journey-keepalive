@@ -1,8 +1,8 @@
 {
   "url": "https://journey-xvdw.onrender.com",
-  "last_ping_at": "2026-12-19T17:23:19.493419+00:00",
-  "status_code": 429,
-  "ok": true,
-  "latency_ms": 162,
-  "runs": 523
+  "last_ping_at": "2026-12-19T20:22:51.201333+00:00",
+  "status_code": 0,
+  "ok": false,
+  "latency_ms": 60011,
+  "runs": 524
 }
